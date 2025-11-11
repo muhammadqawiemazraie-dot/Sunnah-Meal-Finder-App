@@ -1,0 +1,22 @@
+{
+  "name": "my-sunnah-meal-app",
+  "version": "1.0.0",
+  "description": "CSC2923 Final Assignment - Sunnah Meal Planner with API and CRUD",
+  "main": "sunnah-meal-app/main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "keywords": [
+    "electron",
+    "oop",
+    "javascript"
+  ],
+  "author": "Student",
+  "license": "ISC",
+  "dependencies": {
+    "electron": "^28.0.0"
+  },
+  "devDependencies": {
+    "electron": "^28.0.0"
+  }
+}

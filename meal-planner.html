@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weekly Sunnah Meal Plan</title>
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/planner.css">
+</head>
+<body>
+    <div class="app-container planner-page">
+        <header>
+            <h1 class="main-title">My Weekly Sunnah Meal Plan</h1>
+            <p class="subtitle">Plan, edit, and reflect on your Sunnah meals for the week (CRUD).</p>
+            <button id="back-to-search-btn" class="nav-button">← Back to Search</button>
+        </header>
+
+        <!-- RENDERED CONTENT GOES HERE -->
+        <main id="meal-plan-container">
+            <!-- The meal-plan-container will be populated by scripts/planner.js -->
+            <div class="loading">Loading your meal plan...</div>
+        </main>
+        <!-- END RENDERED CONTENT -->
+
+        <footer>
+            <p>&copy; 2025 Sunnah Meal Finder App</p>
+        </footer>
+    </div>
+    
+    <!-- Load the database class first -->
+    <script src="scripts/database.js"></script>
+    <!-- Load the planner script to run the CRUD logic -->
+    <script src="scripts/planner.js"></script>
+
+</body>
+</html>

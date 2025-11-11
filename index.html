@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sunnah Meal Finder</title>
+    <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <h1 class="main-title">Sunnah Meal Finder</h1>
+            <p class="subtitle">Search for recipes using beneficial Sunnah foods like dates, honey, and olives.</p>
+            <button id="go-to-planner-btn" class="nav-button">Go to Weekly Meal Plan →</button>
+        </header>
+
+        <form id="search-form" class="search-bar">
+            <input type="text" id="ingredient-input" placeholder="Search ingredients (e.g., dates, honey, milk)" value="dates, honey" required>
+            <button type="submit" class="search-button">Search Recipes</button>
+        </form>
+
+        <main id="results-container">
+            <!-- Recipe cards will be injected here by scripts/renderer.js -->
+        </main>
+
+        <footer>
+            <p>&copy; 2025 Sunnah Meal Finder App</p>
+        </footer>
+    </div>
+    
+    <!-- Load the classes first -->
+    <script src="scripts/database.js"></script>
+    <script src="scripts/api.js"></script>
+    <!-- Load the main renderer script last -->
+    <script src="scripts/renderer.js"></script>
+
+</body>
+</html>
